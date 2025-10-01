@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Meu Site Biográfico</title>
+
+	<link rel="stylesheet" type="text/css" href="estilocss.css">
+
+</head>
+<body>
+
+	<div></div>
+
+<header>
+
+	<h1>Bem vindo!</h1>
+
+	<nav>
+			
+		<a href="#sobre">sobre mim</a>
+		<a href="#portifolio">Meu portifolio</a>
+		<a href="#contato">Contato</a>
+
+	</nav>
+
+</header>
+
+	<!----------inicio do resumo geral sobre mim------------->
+
+<section id="sobre">
+
+	<div id="conteudo"><!---------inicio do conteudo---------->
+
+		<br>
+		<br>
+		<br>
+		<br>
+		<br>
+		
+				<h1 class="centralizar">Olá, meu nome é Marcelly!</h1>
+
+		<div class="container">	
+			<div class="bloco">
+				<h3 class="centralizar">Programadora Iniciante</h3>
+
+				<p class="teste">
+   			Sou <strong>Marcelly da Silva Fonseca</strong>, desenvolvedora <strong>front-end</strong>. 
+   			com experiência em <strong>HTML, CSS e JavaScript</strong>. 
+    		Tenho paixão por <strong>usar as minhas ideias para criar interfaces agradaveis de forma criativa e interativa</strong> 
+    		e busco sempre criar soluções <strong>rápidas, inovadoras, acessíveis e modernas</strong>. 
+  			</p>
+
+ 			  <p class="teste">
+ 			  	Atualmente, meu foco está em <strong>front-end</strong>, 
+    		mas estou sempre aprendendo novas ferramentas e metodologias. 
+   			Meu objetivo é <strong>me especializar na minha área e contribuir em projetos que unam inovação e impacto positivo para os usuários</strong>.
+  			</p>
+  		</div>
+
+  		<div class="bloco">
+				<h3 class="centralizar">Sobre mim:</h3>
+
+				<p class="teste">
+				Sou graduanda em <strong>Análise e Desenvolvimento de Sistemas na Universidade Estácio Castanhal</strong>, cursando o segundo semestre, fazendo as disciplinas:<strong>Desenvolvimento Web em Html5, Css, Javascript e Php, Arquitetura de Computadores, Banco de Dados e Paradigmas de Linguagens de Programação em Python</strong>. Trabalho na <strong>Empresa Virtualnet</strong> como <strong>atendente e agente administrativa</strong> do Cyber.
+				</p>
+			</div>
+		</div>
+
+	</div><!-------fim do conteudo---------->
+
+</section>
+
+	<!---------fim do resumo geral sobre mim---------->
+
+
+	<!---------inicio do meu portifolio------------->
+
+<section id="portifolio" >
+
+	<h3>Portifólio</h3>
+
+<section class="secao4" id="sobre">
+  <div class="secao4-div">
+
+  	<div class="card">
+    	<div class="sapo">
+      	<div class="olho esq"><div class="pupila"></div></div>
+      	<div class="olho dir"><div class="pupila"></div></div>
+      	<div class="boca"></div>
+      	<div class="braco esq"></div>
+      	<div class="braco dir"></div>
+      	<div class="perna esq"></div>
+      	<div class="perna dir"></div>
+    	</div>
+    	<h2>Parallax</h2>
+    	<p>Imagens e descrições de lugares exóticos e ótimos para viagens de tirar o folego!</p> 
+    	<a class="link" href="projeto_web/indexs.html">veja aqui</a>
+  	</div>
+
+  <div class="card">
+    <div class="sapo">
+      	<div class="olho esq"><div class="pupila"></div></div>
+      	<div class="olho dir"><div class="pupila"></div></div>
+      	<div class="boca"></div>
+      	<div class="braco esq"></div>
+      	<div class="braco dir"></div>
+      	<div class="perna esq"></div>
+      	<div class="perna dir"></div>
+    	</div>
+    	<h2>Projeto Site publicitário</h2>
+    	<p>Projeto de simulação de Site Publicitário.</p>
+    	<a class="link" href="projeto_1/index.html">veja aqui</a>
+  	</div>
+
+   	
+ </section>
+
+</section>
+
+	<!----------fim do meu portifolio------------->
+
+
+	<!---------------inicio de contato------------->
+
+<section id="contato" >	
+
+	<h1 class="centralizar">Meu contato!</h1>
+
+	<div class="centralizar">
+		<strong>
+			email:
+		</strong>
+			marcellyfonseca37@gmail.com
+
+	<br>
+	<br>
+
+	<a href="https://wa.me/5511984202535" target="_blank" class="btn-whatsapp">
+    💬 Fale comigo no WhatsApp
+  </a>
+
+	</div>
+
+	<div>
+		<a href="https://www.instagram.com/_marcelly_fsca_/" target="_blank">
+		
+			<img class="img-cont" src="imgs/insta.png">
+
+		</a>
+
+		<a href="https://www.linkedin.com/in/marcelly-fonseca-undefined-800151355/" target="_blank">
+		
+			<img class="img-cont" src="imgs/linked.png">
+
+		</a>
+
+		<a href="https://github.com/MCellY-7" target="_blank">
+		
+			<img class="img-cont" src="imgs/github.png">
+
+		</a>
+
+	</div>
+
+</section>	
+
+	<!------------fim de contato------------->
+
+
+	<!-----------rodape do site--------------->
+
+<footer id="rodape">
+		<h4>Criado por Marcelly Fonseca &copy;copyright</h4>
+	</footer>
+
+
+	<!-----------inicio do Script------------->
+
+	<script>
+    // Animação ao rolar (ativa seções ao entrar na tela)
+    const sections = document.querySelectorAll("section");
+
+    function revealSections() {
+      const triggerBottom = window.innerHeight * 0.8;
+
+      sections.forEach(section => {
+        const sectionTop = section.getBoundingClientRect().top;
+
+        if (sectionTop < triggerBottom) {
+          section.classList.add("active");
+        }
+      });
+    }
+
+    window.addEventListener("scroll", revealSections);
+    window.addEventListener("load", revealSections);
+
+	/*----------------Script dos cards---------------------*/
+ // Faz cada card pular no clique
+    document.querySelectorAll(".card").forEach(card => {
+      card.addEventListener("click", () => {
+        card.classList.add("active");
+        setTimeout(() => card.classList.remove("active"), 600);
+      });
+    });
+
+    // Olhos seguem o cursor (para todos os sapinhos)
+    document.addEventListener("mousemove", (e) => {
+      document.querySelectorAll(".olho").forEach(olho => {
+        const pupila = olho.querySelector(".pupila");
+        const rect = olho.getBoundingClientRect();
+        const centerX = rect.left + rect.width / 2;
+        const centerY = rect.top + rect.height / 2;
+
+        let angleX = (e.clientX - centerX) / 30;
+        let angleY = (e.clientY - centerY) / 30;
+
+        const maxMove = 6;
+        angleX = Math.max(-maxMove, Math.min(maxMove, angleX));
+        angleY = Math.max(-maxMove, Math.min(maxMove, angleY));
+
+        pupila.style.transform = `translate(${angleX}px, ${angleY}px)`;
+      });
+    });
+  </script>
+
+</body>
+</html>

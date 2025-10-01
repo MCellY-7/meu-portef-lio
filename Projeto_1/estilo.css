@@ -1,0 +1,81 @@
+body{
+	margin: 0;
+	background: #d2d2c1 url('imagensprojeto/fundo.jpg');
+	font: 16px Arial, Helvetica, sans-serif;
+	place-items: center;
+}
+
+.banner{
+	width: 100%;
+	height: 300px;
+	background-image: url(imagensprojeto/modelo1.jpeg);
+	background-size: cover;
+	background-position: center;
+
+}
+
+#conteudo{
+	width: 1200px;
+	box-shadow: 5px 5px 10px gray;
+	margin-bottom: 50px;
+}
+
+nav{
+	background: #333;
+	text-align: center;
+}
+
+a{
+	display: inline-block;
+	color: #4b566a;
+	background: #c5c5b2;
+	text-decoration: none;
+	font-weight: bold;
+	padding: 10px;
+	margin: 0;
+	flex: 1;
+}
+
+a:hover{
+	color: #FFF;
+	background: #e4f371;
+}
+
+#rodape{
+	text-align: center;
+	bottom: 0;
+	padding: 10px;
+	background: #fff;
+	width: 100%;
+}
+
+p{
+	text-align: justify;
+	width: 600px;
+	margin: 0 auto;
+	padding: 20px;
+}
+
+h1{
+	color: #828271;
+	font-size: 1.2em;
+	text-align: center;
+	margin-top: 20px;
+}
+
+.img-publicidade{
+	border: 10px solid #c3c3ae;
+	display: block;
+	margin: 0 auto;
+	width: 600px;
+	transition: transition 0.1s ease;
+}
+
+.img-publicidade:hover{
+	transform: scale(1.2);/*aumentar 20%*/
+	cursor: pointer;
+}
+
+.centralizar{
+	text-align: center;
+}
